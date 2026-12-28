@@ -29,16 +29,16 @@
 
 ### Claude Code
 
-- [Scope Agent Permissions with allowedTools](03-claude-code/scope-permissions-with-allowed-tools.md)
-- [Use CLAUDE.md as Persistent Memory](03-claude-code/use-claude-md-as-persistent-memory.md)
+- [Scope Agent Permissions with allowedTools](03-claude-code/001-scope-permissions-with-allowed-tools.md)
+- [Use CLAUDE.md as Persistent Memory](03-claude-code/002-use-claude-md-as-persistent-memory.md)
 
 ### Multi-Agent
 
-- [Fan-Out Then Synthesize for Research Tasks](04-multi-agent/fan-out-then-synthesize.md)
+- [Fan-Out Then Synthesize for Research Tasks](04-workflows/001-fan-out-then-synthesize.md)
 
 ### Custom Skills
 
-- [A SKILL.md is the Only Required File](05-custom-skills/skill-md-is-the-only-required-file.md)
+- [A SKILL.md is the Only Required File](05-custom-skills/001-skill-md-is-the-only-required-file.md)
 
 ---
 
